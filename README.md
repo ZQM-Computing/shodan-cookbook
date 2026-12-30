@@ -27,6 +27,10 @@ A **Shodan cookbook** for internet-device search from the command line. Patterns
 
 Security researchers who query internet-device data from the CLI.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
