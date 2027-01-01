@@ -31,6 +31,8 @@ Security researchers who query internet-device data from the CLI.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For the defensive operating pattern, see [Own-asset exposure review with Shodan](docs/own-asset-exposure-review.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
